@@ -1,0 +1,19 @@
+display_name: "安全设备维保扩容招投标商机雷达"
+display_name_en: "Security Appliance Maintenance Expansion Tender Radar"
+short_description: "发现安全设备维保与扩容采购商机，核验维保期、设备清单、扩容规格与备件条款"
+description: "查询安全设备维保与扩容方向的招标公告、中标（成交）结果、采购意向与变更澄清，覆盖安全设备原厂维保与延保、质保延期与续保、第三方维保服务与技术支撑、特征库与规则库升级订阅、备件与故障更换、板卡与接口模块扩容、授权与许可扩容、并发与吞吐扩容、存储扩容，以及安全设备运维服务。按项目类别、地区、时间、金额、采购人和企业筛选，输出项目清单、关键字段、公告原文链接与核验状态；默认全国近30天第1页，分析默认近6个月采样。维保期与响应时限、覆盖设备清单与型号、扩容规格与容量、备件与到场要求、升级版本与订阅周期、付款与验收、金额口径一律以公告原文为准，不预设设备品牌、型号、数量与服务等级，不代为维保或扩容。"
+default_prompt: "使用 $security-appliance-maintenance-expansion-tender-radar 查找安全设备维保与扩容商机，并依据公告核验维保期与响应时限、覆盖设备清单、扩容规格与备件到场条款。"
+examples_zh:
+  - "查全国近30天安全设备维保与扩容的招标公告，先看第1页。"
+  - "核验这份招标是否写明维保期与响应时限、覆盖设备清单与型号、扩容规格与备件到场要求。"
+  - "分析近6个月安全设备维保项目公告的地区分布，区分原厂维保延续、第三方维保服务、扩容升级与备件供货，说明样本范围与限制。"
+examples_en:
+  - "Find security appliance maintenance and expansion tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states the service window and response times, covered device list and models, expansion specifications and spare-part on-site terms."
+  - "Analyze the regional distribution of appliance maintenance notices over the last six months, separating vendor renewal, third-party maintenance, expansion, and spare-part supply, and state the sample limits."
+interface:
+  display_name: "安全设备维保扩容招投标商机雷达"
+  short_description: "发现安全设备维保与扩容采购商机，核验维保期、设备清单、扩容规格与备件条款"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $security-appliance-maintenance-expansion-tender-radar 查找并核验安全设备维保扩容商机。"
